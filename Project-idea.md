@@ -12,3 +12,6 @@ Game idea- similar to e.g. Gladiatus, online board games, etc. The point is to h
 ## Technologies
 - elixir
 - phoenix
+
+## Links
+1. https://lobby.gladiatus.gameforge.com/en_GB/
